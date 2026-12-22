@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Linnak</title>
+<style>
+html,body{margin:0;height:100%;background:#A9D4E6;overflow:hidden;font-family:system-ui,sans-serif}
+#mang{display:block;width:100%;height:100%;outline:none;touch-action:none}
+#laeb{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#1E2A38;font-size:22px;background:#A9D4E6}
+#alus{width:260px;height:14px;border-radius:7px;background:#fff}
+#tait{width:0;height:100%;border-radius:7px;background:#1F5C6B}
+</style>
+</head>
+<body>
+<canvas id="mang" tabindex="0" aria-label="Linnak: Minu kodu"></canvas>
+<div id="laeb" role="status"><div id="teade">Laen mängu</div><div id="alus"><div id="tait"></div></div></div>
+<script src="Build/Veeb.loader.js"></script>
+<script>
+createUnityInstance(document.getElementById("mang"),{
+  dataUrl:"Build/Veeb.data.unityweb",frameworkUrl:"Build/Veeb.framework.js.unityweb",
+  codeUrl:"Build/Veeb.wasm.unityweb",
+  streamingAssetsUrl:"StreamingAssets",companyName:"DefaultCompany",productName:"Linnak",productVersion:"0.1.0",
+  devicePixelRatio:Math.min(window.devicePixelRatio||1,2)
+},function(p){document.getElementById("tait").style.width=(100*p)+"%"}).then(function(){
+  document.getElementById("laeb").remove();document.getElementById("mang").focus();
+}).catch(function(){document.getElementById("teade").textContent="Mäng ei käivitunud. Proovi lehte uuesti laadida."});
+</script>
+</body>
+</html>

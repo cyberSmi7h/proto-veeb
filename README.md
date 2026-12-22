@@ -1,2 +1,3 @@
 # proto-veeb
-Testversiooni veebimajutus (ainult valmis failid)
+
+Testversiooni veebimajutus. Siin on ainult valmis failid, lähtekood on mujal.
