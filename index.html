@@ -16,7 +16,7 @@ html,body{margin:0;height:100%;background:#A9D4E6;overflow:hidden;font-family:sy
 <body>
 <canvas id="mang" tabindex="0" aria-label="Linnak: Minu kodu"></canvas>
 <div id="laeb" role="status"><div id="teade">Laen mängu</div><div id="alus"><div id="tait"></div></div></div>
-<script src="Build/Veeb.loader.js?v=202612231042"></script>
+<script src="Build/Veeb.loader.js?v=202612231050"></script>
 <script>
 // Väikeses aknas joonistatakse kahekordse täpsusega, muidu on tekst udune. Suurel ekraanil pole seda vaja.
 function teravus(){
@@ -24,8 +24,8 @@ function teravus(){
   return d<2&&p*4<=3600000?d*2:Math.min(d,2);
 }
 createUnityInstance(document.getElementById("mang"),{
-  dataUrl:"Build/Veeb.data.unityweb?v=202612231042",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231042",
-  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231042",
+  dataUrl:"Build/Veeb.data.unityweb?v=202612231050",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231050",
+  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231050",
   streamingAssetsUrl:"StreamingAssets",companyName:"DefaultCompany",productName:"Linnak",productVersion:"0.1.0",
   devicePixelRatio:teravus()
 },function(p){document.getElementById("tait").style.width=(100*p)+"%"}).then(function(u){
