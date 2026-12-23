@@ -23,7 +23,7 @@ html,body{margin:0;height:100%;background:#A9D4E6;overflow:hidden;font-family:sy
 <body>
 <div id="raam"><canvas id="mang" tabindex="0" aria-label="Linnak: Minu kodu"></canvas></div>
 <div id="laeb" role="status"><svg viewBox="0 0 420 250" aria-hidden="true"><polygon points="210,40 410,150 210,248 10,150" fill="#7CB14A"/><polygon points="96,200 124,214 352,121 330,108" fill="#7D868D"/><g stroke="#F7F5F0" stroke-width="3" stroke-dasharray="16 14"><path d="M122 201 338 116"/></g><rect x="79" y="129" width="6" height="17" fill="#A5754D"/><circle cx="82" cy="117" r="17" fill="#5F8F3E"/><circle cx="78" cy="113" r="11" fill="#7CB14A"/><rect x="193" y="67" width="6" height="15" fill="#A5754D"/><circle cx="196" cy="56" r="15" fill="#5F8F3E"/><circle cx="192" cy="53" r="9" fill="#7CB14A"/><polygon points="274,119 314,96 314,62 294,50 274,85" fill="#E3DACB"/><polygon points="222,89 274,119 274,85 222,55" fill="#F3ECE0"/><polygon points="213,60 273,95 298,49 238,15" fill="#5FA39B"/><path d="M298,49L323,66" stroke="#F7F5F0" stroke-width="3"/><polygon points="243,101 254,107 254,85 243,79" fill="#2F7D77"/><polygon points="227,81 236,86 236,74 227,69" fill="#7DBEDD"/><polygon points="261,101 270,106 270,93 261,88" fill="#7DBEDD"/><polygon points="288,99 300,92 300,78 288,86" fill="#7DBEDD"/><polygon points="164,164 211,137 211,99 188,86 164,126" fill="#E6DDCD"/><polygon points="103,129 164,164 164,126 103,91" fill="#F6F0E4"/><polygon points="93,97 163,137 192,86 122,45" fill="#D25832"/><path d="M192,86L221,104" stroke="#F7F5F0" stroke-width="3"/><polygon points="127,143 141,151 141,126 127,118" fill="#2876CA"/><polygon points="109,120 119,126 119,112 109,106" fill="#7DBEDD"/><polygon points="149,143 159,149 159,136 149,130" fill="#7DBEDD"/><polygon points="180,142 195,133 195,118 180,126" fill="#7DBEDD"/><circle class="suits" cx="172" cy="50" r="7" fill="#fff"/><circle class="suits" cx="172" cy="50" r="7" fill="#fff"/><rect x="315" y="152" width="6" height="16" fill="#A5754D"/><circle cx="318" cy="141" r="16" fill="#5F8F3E"/><circle cx="314" cy="137" r="10" fill="#7CB14A"/><rect x="223" y="218" width="6" height="14" fill="#A5754D"/><circle cx="226" cy="208" r="14" fill="#5F8F3E"/><circle cx="222" cy="205" r="9" fill="#7CB14A"/></svg><b>Minu kodu</b><div id="teade">Laen mängu</div><div id="alus" role="progressbar" aria-label="Laen mängu"><div id="tait"></div></div></div>
-<script src="Build/Veeb.loader.js?v=202612231822"></script>
+<script src="Build/Veeb.loader.js?v=202612231842"></script>
 <script>
 // Väikeses aknas joonistatakse kahekordse täpsusega, muidu on tekst udune. Suurel ekraanil pole seda vaja.
 function teravus(){
@@ -31,8 +31,8 @@ function teravus(){
   return d<2&&p*4<=3600000?d*2:Math.min(d,2);
 }
 createUnityInstance(document.getElementById("mang"),{
-  dataUrl:"Build/Veeb.data.unityweb?v=202612231822",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231822",
-  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231822",
+  dataUrl:"Build/Veeb.data.unityweb?v=202612231842",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231842",
+  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231842",
   streamingAssetsUrl:"StreamingAssets",companyName:"DefaultCompany",productName:"Linnak",productVersion:"0.1.0",
   devicePixelRatio:teravus()
 },function(p){document.getElementById("tait").style.width=(100*p)+"%"}).then(function(u){
