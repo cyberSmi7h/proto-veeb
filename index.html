@@ -2,11 +2,13 @@
 <html lang="et">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Linnak</title>
 <style>
 html,body{margin:0;height:100%;background:#A9D4E6;overflow:hidden;font-family:system-ui,sans-serif}
+/* Sälk ja alumine riba jäävad mänguväljast välja */
+#raam{position:fixed;top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);bottom:env(safe-area-inset-bottom,0px);left:env(safe-area-inset-left,0px)}
 #mang{display:block;width:100%;height:100%;outline:none;touch-action:none}
 #laeb{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#1E2A38;font-size:22px;background:#A9D4E6}
 #alus{width:260px;height:14px;border-radius:7px;background:#fff}
@@ -14,9 +16,9 @@ html,body{margin:0;height:100%;background:#A9D4E6;overflow:hidden;font-family:sy
 </style>
 </head>
 <body>
-<canvas id="mang" tabindex="0" aria-label="Linnak: Minu kodu"></canvas>
+<div id="raam"><canvas id="mang" tabindex="0" aria-label="Linnak: Minu kodu"></canvas></div>
 <div id="laeb" role="status"><div id="teade">Laen mängu</div><div id="alus"><div id="tait"></div></div></div>
-<script src="Build/Veeb.loader.js?v=202612231216"></script>
+<script src="Build/Veeb.loader.js?v=202612231302"></script>
 <script>
 // Väikeses aknas joonistatakse kahekordse täpsusega, muidu on tekst udune. Suurel ekraanil pole seda vaja.
 function teravus(){
@@ -24,8 +26,8 @@ function teravus(){
   return d<2&&p*4<=3600000?d*2:Math.min(d,2);
 }
 createUnityInstance(document.getElementById("mang"),{
-  dataUrl:"Build/Veeb.data.unityweb?v=202612231216",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231216",
-  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231216",
+  dataUrl:"Build/Veeb.data.unityweb?v=202612231302",frameworkUrl:"Build/Veeb.framework.js.unityweb?v=202612231302",
+  codeUrl:"Build/Veeb.wasm.unityweb?v=202612231302",
   streamingAssetsUrl:"StreamingAssets",companyName:"DefaultCompany",productName:"Linnak",productVersion:"0.1.0",
   devicePixelRatio:teravus()
 },function(p){document.getElementById("tait").style.width=(100*p)+"%"}).then(function(u){
