@@ -2396,3 +2396,6 @@ test.tagasi.lopetas = Lõpetas siin
 test.tagasi.mang = Alustas uut mängu
 raha.vorm = €{0}
 keel.suurtaht = jah
+salvestus.pealkiri = Your game will not be saved in this browser.
+salvestus.tekst = If you close the page, you will have to start again.
+salvestus.puudub = Your game will not be saved in this browser. If you close the page, you will have to start again.
