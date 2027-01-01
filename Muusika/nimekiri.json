@@ -1,0 +1,10 @@
+{
+  "yldtugevus": 0.5,
+  "tous": 20,
+  "langus": 30,
+  "vahe": [60, 120],
+  "taustad": { "oo": "" },
+  "lood": [
+    { "fail": "hommikulinnud.mp3", "kordaja": 1, "linnud": true }
+  ]
+}

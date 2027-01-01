@@ -1,0 +1,22 @@
+LINNAK: MUUSIKA JA HELIDE LITSENTSID (31.12.2026)
+
+hommikulinnud.mp3
+  Lugu: Morning Birds (Harp and Birds)
+  Autor: KonstantinPazuzuStudio
+  Link: https://pixabay.com/music/modern-classical-morning-birds-harp-and-birds-525277/
+  Litsents: Pixabay Content License (https://pixabay.com/service/license-summary/)
+  Muudetud: pehmemaks töödeldud, mono, väiksem maht.
+  NB: autor on märkinud Content ID. Videotes seda lugu ei kasutata.
+  Ajutine lugu, kinnitas Raul 31.12.2026.
+
+Resources/Helid: kriuks, tuul, nurr
+  Tehtud selle mängu jaoks arvutuslikult, võõrast salvestust ei ole.
+
+Ootel, mängus ei ole: linnulaul ja ritsikad (vaja on päris salvestust). Vihmaheli ei tule.
+
+nimekiri.json: "tous" ja "langus" on sekundid, "vahe" on muusikata pausi lühim ja pikim aeg sekundites.
+
+KUIDAS LUGU VAHETADA
+  Pane uus mp3 siia kausta ja muuda nimekiri.json. Koodi muuta ei ole vaja.
+  Uuele loole anna uus failinimi, muidu mängib brauser vana.
+  Kuni 1 MB loo kohta. "linnud": true tähendab, et linnulaul on loo sees ja mäng eraldi lindu peale ei mängi.
