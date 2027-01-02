@@ -2716,24 +2716,24 @@ juhend.pere = Your family can give you advice. You decide whether to buy it.
 
 # Rändturg ja kaks elu kõrvuti (sõnum 85)
 turg.pealkiri = Travelling market
-turg.algus = The travelling traders are at the market today. Take your time and look around.
+turg.algus = There’s a travelling market today. Take your time and look around.
 turg.koht.leib = Bread stall
 turg.koht.lelud = Toy stall
 turg.koht.myts = Hat stall
-turg.leib = The stallholder says, “After four o’clock, I sell bread and vegetables at half price.”
-turg.lelud = There are balls and spinning tops on the stall. You can just have a look.
-juhend.turg = Feel free to look around. You don’t have to buy anything.
+turg.leib = The seller says, “After four I sell bread and vegetables at half price.”
+turg.lelud = There are balls and spinning tops here. Looking is free.
+juhend.turg = Looking doesn’t cost anything. You don’t have to buy.
 kaks.pealkiri = Two lives side by side
-kaks.algus = Think of a decision you made and select it. Let’s see what might have happened if you’d chosen differently.
-kaks.sinu = What happened
-kaks.teine = What might have happened
-kaks.raha0 = You had the same amount of money
+kaks.algus = Choose one of your decisions. Let’s see what would have happened with another choice.
+kaks.sinu = This is how it went
+kaks.teine = This is how it could have gone
+kaks.raha0 = No change in money
 kaks.kysimus = What matters to you?
 kaks.lopp = Look at both pictures. Which one shows the things that matter to you?
 kaks.molemal = Both
-juhend.kaks = This comparison won’t change your game.
-juhend.kaks.lopp = There’s something good in both pictures. Your answer won’t be graded.
-kaks.risk = If you’d chosen differently, this might also have happened later: {0}.
+juhend.kaks = Your game stays as it was.
+juhend.kaks.lopp = Both pictures have something good. Your answer isn’t graded.
+kaks.risk = With the other choice, this could also have happened later: {0}.
 
 # Meenutusküsimused, märgid enne häda ja Otto õpib sinult (sõnumid 74, 85 ja 121)
 mark.pesumasin = The washing machine makes a strange clatter.
