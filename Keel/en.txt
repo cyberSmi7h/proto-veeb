@@ -2713,3 +2713,24 @@ pere.vastus3 = Yes, we’ll take turns. / Ask me first. / I want it just for me.
 pere.lopp = Thanks for talking with us. You saved the money and you decide.
 pere.valik = Buy it / Wait / Think some more
 juhend.pere = Your family won’t say no. In the end, you decide.
+
+# Rändturg ja kaks elu kõrvuti (sõnum 85)
+turg.pealkiri = Travelling market
+turg.algus = There’s a travelling market today. Take your time and look around.
+turg.koht.leib = Bread stall
+turg.koht.lelud = Toy stall
+turg.koht.myts = Hat stall
+turg.leib = The seller says, “After four I sell bread and vegetables at half price.”
+turg.lelud = There are balls and spinning tops here. Looking is free.
+juhend.turg = Looking doesn’t cost anything. You don’t have to buy.
+kaks.pealkiri = Two lives side by side
+kaks.algus = Choose one of your decisions. Let’s see what would have happened with another choice.
+kaks.sinu = This is how it went
+kaks.teine = This is how it could have gone
+kaks.raha0 = No change in money
+kaks.kysimus = What matters to you?
+kaks.lopp = Which picture has the things that matter to you?
+kaks.molemal = Both
+juhend.kaks = Your game stays as it was.
+juhend.kaks.lopp = Both pictures have something good. Your answer isn’t graded.
+kaks.risk = With the other choice, this could also have happened later: {0}.
